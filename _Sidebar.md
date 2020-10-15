@@ -1,0 +1,1 @@
+For the bot on Twitter! [![Follow on Twitter](https://img.shields.io/twitter/follow/LGBTQotd?label=Follow&style=social)](https://twitter.com/LGBTQotd)
