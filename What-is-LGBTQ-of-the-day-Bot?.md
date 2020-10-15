@@ -10,7 +10,7 @@
 
 ## Production Details
 
-View in production [on Twitter](https://twitter.com/LGBTQotd)!
+View in production [on Twitter](https://twitter.com/LGBTQotd)! [![Follow on Twitter](https://img.shields.io/twitter/follow/LGBTQotd?label=Follow&style=social)](https://twitter.com/LGBTQotd)
 
 Hosted with Heroku. Twitter API tokens, keys, and secrets are held there.
 
