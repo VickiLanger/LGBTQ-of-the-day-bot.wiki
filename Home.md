@@ -25,6 +25,7 @@ Job				Frequency
 * $ python tweet.py		 - Daily at 6:00 PM UTC / 2 pm est
 * $ python tweet.py		 - Daily at 9:00 PM UTC / 5 pm est
 * $ python tweet_history.py	 - Daily at 11:30 AM UTC / 7:30 am est
+* $ python tweet_annual_days.py	 - Daily at 11:00 AM UTC / 7:00 am est
 
 
 ***
